@@ -1,0 +1,11 @@
+# Local investigation, probes and extracted reference material
+.scratch/
+
+# Dependencies and local tooling
+node_modules/
+*.log
+*.tmp
+
+# Editor / OS files
+.DS_Store
+Thumbs.db

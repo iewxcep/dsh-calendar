@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Calendar",
+    "description": "A local calendar inside DSH with month, week, day and agenda views. Supports multiple local calendars, drag-to-reschedule, conflict warnings, recurring events, reminders, .ics import/export, and calendar tools for the assistant. Data stays on this machine."
+  }
+}
